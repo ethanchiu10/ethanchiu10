@@ -1,4 +1,4 @@
-Hi, I'm Ethan, a freelance interactive developer in Bangkok. I build campaign sites, product launches, games, and real-time 3D and AR for the browser.
+Hi, I'm Ethan, a freelance creative developer in Bangkok. I build campaign sites, product launches, games, and real-time 3D and AR for the browser.
 
 **Recent work**
 
